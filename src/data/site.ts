@@ -45,7 +45,7 @@ export const projects: Project[] = [
     tags: ["React", "TypeScript", "Vite", "Firebase", "openFDA"],
     year: "2026",
     status: "live",
-    liveUrl: "https://rx-scout.web.app",
+    liveUrl: "https://rx-scout.org",
     // repoUrl intentionally omitted — repo is currently private.
   },
   // Add more projects here as you build them, e.g.:
