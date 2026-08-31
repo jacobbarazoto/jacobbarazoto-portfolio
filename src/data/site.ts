@@ -40,12 +40,12 @@ export const projects: Project[] = [
     title: "CINDY",
     blurb:
       "A 20 minute AMRAP tracker. Countdown clock to the hundredth, a tap " +
-      "square for rounds, split logging, a ghost pacer, and a local top 10 " +
-      "board — single file, no build step.",
-    tags: ["JavaScript", "PWA"],
+      "square for rounds, split logging, a ghost pacer, and a shared global " +
+      "leaderboard with Google sign-in. Installable on Android and iPhone.",
+    tags: ["JavaScript", "Vite", "Firebase", "PWA"],
     year: "2026",
     status: "live",
-    liveUrl: "https://jacobbarazoto.github.io/cindy/",
+    liveUrl: "https://cindy-amrap.web.app",
     repoUrl: "https://github.com/jacobbarazoto/cindy",
   },
   {
