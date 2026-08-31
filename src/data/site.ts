@@ -36,6 +36,19 @@ export const profile: Profile = {
 
 export const projects: Project[] = [
   {
+    slug: "cindy",
+    title: "CINDY",
+    blurb:
+      "A 20 minute AMRAP tracker. Countdown clock to the hundredth, a tap " +
+      "square for rounds, split logging, a ghost pacer, and a local top 10 " +
+      "board — single file, no build step.",
+    tags: ["JavaScript", "PWA"],
+    year: "2026",
+    status: "live",
+    liveUrl: "https://jacobbarazoto.github.io/cindy/",
+    repoUrl: "https://github.com/jacobbarazoto/cindy",
+  },
+  {
     slug: "rx-scout",
     title: "rx-scout",
     blurb:
