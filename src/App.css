@@ -93,13 +93,16 @@
   letter-spacing: -0.01em;
   font-weight: 600;
 }
-.year {
-  margin-left: auto;
-  font-family: var(--mono);
-  font-size: 0.8rem;
+.project-note {
+  font-size: 0.85rem;
+  font-style: italic;
   color: var(--muted);
+  border-left: 2px solid var(--border);
+  padding-left: 0.6rem;
+  margin: 0.4rem 0 0.8rem;
 }
 .status {
+  margin-left: auto;
   font-family: var(--mono);
   font-size: 0.68rem;
   font-weight: 600;

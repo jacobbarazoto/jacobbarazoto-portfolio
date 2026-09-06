@@ -14,10 +14,11 @@ export default function ProjectCard({ project }: { project: Project }) {
         <span className={`status status-${project.status}`}>
           {STATUS_LABEL[project.status]}
         </span>
-        <span className="year">{project.year}</span>
       </div>
 
       <p className="project-blurb">{project.blurb}</p>
+
+      {project.note && <p className="project-note">{project.note}</p>}
 
       <ul className="tags">
         {project.tags.map((t) => (
