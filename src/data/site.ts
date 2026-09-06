@@ -61,6 +61,20 @@ export const projects: Project[] = [
     liveUrl: "https://rx-scout.org",
     // repoUrl intentionally omitted — repo is currently private.
   },
+  {
+    slug: "org-atlas",
+    title: "org-atlas",
+    blurb:
+      "Interactive visualizer for Salesforce org automation. Pick an object and a DML " +
+      "operation and it renders how the save flows through flows, Apex triggers, " +
+      "validation rules, and workflow rules in Salesforce order of execution — with " +
+      "cross-object cascades, recursion detection, and a field-writers lens.",
+    tags: ["TypeScript", "React", "Fastify", "Salesforce"],
+    year: "2026",
+    status: "live",
+    liveUrl: "https://org-atlas-demo.fly.dev",
+    repoUrl: "https://github.com/jacobbarazoto/org-atlas",
+  },
   // Add more projects here as you build them, e.g.:
   // {
   //   slug: "next-thing",
